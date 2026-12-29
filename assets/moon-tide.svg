@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="80" viewBox="0 0 288 80">
+  <title>月下归帆</title>
+  <circle cx="168" cy="23" r="12.5" fill="#c5a267"/>
+  <g fill="#8092a0">
+    <path opacity=".39" d="M4 44q13-1 23-4l9-1 12-5 6 1 5-2 5 1 12 6 7 1 5 3Zm190 0 18-4 5-2 4 1 15-6 6 2 6-1 17 7 18 3Z"/>
+    <path opacity=".64" d="m13 44 9-2 5-2 6 1 10-1 16 3 10 1Zm207 0 17-2 11-4 6 1 5-1 8 4 11 2Z"/>
+  </g>
+  <g fill="#627e8d">
+    <path d="M0 44q57-1.2 151 0-88 .9-151 0Zm185 0q49-1.1 103 0-56 1-103 0Z"/>
+    <path d="M90 47.3Q97 40 100.3 28L100 47Q96 45.6 90 47.3Zm12-15 5.6 14.5-5.6-.7ZM87 49q12 .2 23-1l-4 3H91Z"/>
+  </g>
+  <g fill="none" stroke="#6e8999" stroke-linecap="round">
+    <path opacity=".53" d="M24 48h15m6 0h22m6 0h5m38 0h14m5 0h8m48 0h23m7 0h7m6 0h28M53 53h15m7 0h5m31 0h10m5 0h14m50 0h16m5 0h6m16 0h9M66 59h6m8 0h12m18 0h17m6 0h6m51 0h6m7 0h19"/>
+    <path opacity=".74" d="M89 53h16m-10 3h7m-5 3h3m-6 3h7"/>
+    <path opacity=".32" d="M86 65h8m7 0h17m8 0h5m53 0h16m6 0h5m-98 6h8m10 0h12m48 0h6"/>
+  </g>
+  <g fill="none" stroke="#c5a267" stroke-linecap="round">
+    <path d="M157 44h22m-19 3h8m3 0h4m-23 3h8m4 0h16m-25 3h18m5 0h6m-33 3.5h4m5 0h8m4 0h7"/>
+    <path opacity=".72" d="M157 60h15m7 0h4m-34 3.5h8m8 0h12m-21 4h10m6 0h3m-12 4h7"/>
+    <path opacity=".47" d="M146 67.5h4m26 4h5m-21 4h6"/>
+  </g>
+</svg>
